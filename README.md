@@ -2,8 +2,8 @@
 
 In August 2026 EQT Infrastructure agreed to buy Cleanaway Waste Management (ASX: CWY) for A$3.095 cash per share. Before the scheme booklet comes out, I built the report an independent expert would write, using only public information and the ASIC RG 111 framework.
 
-**Read the report:** [Cleanaway_Shadow_IER.pdf](Cleanaway_Shadow_IER.pdf)
-**Model:** [Cleanaway_Shadow_IER_Model.xlsx](Cleanaway_Shadow_IER_Model.xlsx)
+- **Read the report:** [Cleanaway_Shadow_IER.pdf](Cleanaway_Shadow_IER.pdf)
+- **Model:** [Cleanaway_Shadow_IER_Model.xlsx](Cleanaway_Shadow_IER_Model.xlsx)
 
 ## Conclusion
 
